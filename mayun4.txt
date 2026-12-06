@@ -187,8 +187,8 @@ CCTV-13新闻,http://218.206.193.218:8888/hls/13/index.m3u8
 广州新闻,https://tencentplaywebsite.gztv.com/live/xinwen.m3u8?txSecret=c53d0e4d014632321a8e0efd6abecda4&txTime=193108637cb
 广州南国都市,https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de
 广州南国都市,https://tencentplaywebsite.gztv.com/live/nanguodushi.m3u8?txSecret=6a8b48f5aa911a8a860e061961971710&txTime=19744c5bcb0
-广西卫视,http://107.150.60.122/live/gxwshd.m3u8
 广西卫视,http://38.75.136.137:98/gslb/dsdqpub/gxwshd.m3u8?auth=testpub
+广西卫视,http://107.150.60.122/live/gxwshd.m3u8
 广西卫视,http://218.13.170.98:9901/tsfile/live/1019_1.m3u8
 广西新闻,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxxw
 广西新闻,http://107.150.60.122/live/gxxw.m3u8
@@ -200,13 +200,10 @@ CCTV-13新闻,http://218.206.193.218:8888/hls/13/index.m3u8
 梧州新闻综合,http://live.wuzhourm.cn/xwzh/index.m3u8
 梧州新闻综合,http://live.wuzhourm.cn:80/xwzh/index.m3u8
 梧州教育生活,http://live.wuzhourm.cn/jysh/index.m3u8
-凤凰中文,http://173.208.234.146/live/fhzw.m3u8
 凤凰中文,http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv
 凤凰中文,http://112.92.129.96:9898/hls/128/index.m3u8
-凤凰资讯,http://173.208.234.146/live/fhzx.m3u8
 凤凰资讯,http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
 凤凰香港,http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv
-澳视澳门,http://iptv.4666888.xyz/iptv2A.php?id=19
 台视新闻,https://live.wcetv.com/hls/master-ttvnews.m3u8
 CNA,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8?zshijd
 CNA,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
@@ -219,12 +216,9 @@ CGTN,http://t.061899.xyz/tl/dq.php?id=cgtn
 BBC NEWS,https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
 NBC News Now,https://livehub-voidnet.onrender.com/cluster/streamcore/us/NBC_REDIS.m3u8
 FOX NOW,https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
-FRANCE24,http://iptv.4666888.xyz/iptv2A.php?id=48
 WionNews,https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 Zoo Moo (Australia),https://zoomoo-samsungau.amagi.tv/playlist.m3u8
 Action Hollywood,https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungau/playlist.m3u8
-CinemaWorld,http://iptv.4666888.xyz/iptv2A.php?id=40
-CHINA MOVIE,http://iptv.4666888.xyz/iptv2A.php?id=18
 省卫视,#genre#
 广西卫视,http://113.15.109.216:59901/tsfile/live/0113_1.m3u8
 广西卫视,http://38.75.136.137:98/gslb/dsdqpub/gxwshd.m3u8?auth=testpub
@@ -280,13 +274,10 @@ CHINA MOVIE,http://iptv.4666888.xyz/iptv2A.php?id=18
 广西卫视,http://38.75.136.137:98/gslb/dsdqpub/gxwshd.m3u8?auth=testpub
 东南卫视,http://38.75.136.137:98/gslb/dsdqpub/dnwshd.m3u8?auth=testpub
 港澳台,#genre#
-凤凰中文,http://173.208.234.146/live/fhzw.m3u8
 凤凰中文,http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv
 凤凰中文,http://112.92.129.96:9898/hls/128/index.m3u8
-凤凰资讯,http://173.208.234.146/live/fhzx.m3u8
 凤凰资讯,http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
 凤凰香港,http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv
-澳视澳门,http://iptv.4666888.xyz/iptv2A.php?id=19
 台视新闻,https://live.wcetv.com/hls/master-ttvnews.m3u8
 风儿ventoTV,#genre#
 广东珠江,http://74.91.26.218:82/live/gdzj.m3u8
@@ -311,7 +302,6 @@ NHK World,http://170.83.16.50/NHK_WORLD/index.m3u8
 BBC NEWS,https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
 NBC News Now,https://livehub-voidnet.onrender.com/cluster/streamcore/us/NBC_REDIS.m3u8
 FOX NOW,https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
-FRANCE24,http://iptv.4666888.xyz/iptv2A.php?id=48
 WionNews,https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 Arirang,http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b656000_sleng.m3u8
 Arirang,https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8
