@@ -244,6 +244,10 @@ CCTV-14少儿,http://112.123.243.37:50085/tsfile/live/0015_1.m3u8
 广西卫视,http://112.123.243.37:50085/tsfile/live/0137_1.m3u8
 南宁新闻综合,https://hls.nntv.cn/nnlive/XWZH_24.m3u8
 南宁新闻综合,http://hls.nntv.cn/nnlive/XWZH_24.m3u8
+桂林新闻综合,rtmp://202.103.242.190/live/TVxw
+桂林新闻综合,rtmp://mchb.gltvs.com/live/TVxw
+桂林科教旅游,rtmp://202.103.242.190/live/TVkj
+桂林科教旅游,rtmp://mchb.gltvs.com/live/TVkj
 梧州新闻综合,http://live.wuzhourm.cn/xwzh/index.m3u8
 梧州新闻综合,http://live.wuzhourm.cn:80/xwzh/index.m3u8
 梧州教育生活,http://live.wuzhourm.cn/jysh/index.m3u8
@@ -350,6 +354,10 @@ Action Hollywood,https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningi
 南宁新闻综合,rtmp://live.gxrb.com.cn/tv/nntv
 南宁新闻综合,https://hls.nntv.cn/nnlive/XWZH_24.m3u8
 南宁新闻综合,http://hls.nntv.cn/nnlive/XWZH_24.m3u8
+桂林新闻综合,rtmp://202.103.242.190/live/TVxw
+桂林新闻综合,rtmp://mchb.gltvs.com/live/TVxw
+桂林科教旅游,rtmp://202.103.242.190/live/TVkj
+桂林科教旅游,rtmp://mchb.gltvs.com/live/TVkj
 梧州新闻综合,http://live.wuzhourm.cn/xwzh/index.m3u8
 梧州新闻综合,http://live.wuzhourm.cn:80/xwzh/index.m3u8
 梧州教育生活,http://live.wuzhourm.cn/jysh/index.m3u8
