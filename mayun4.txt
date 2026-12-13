@@ -193,20 +193,6 @@ CCTV-12社会与法,http://221.226.51.220:50081/newlive/live/hls/12/live.m3u8
 CCTV-13新闻,http://221.226.51.220:50081/newlive/live/hls/13/live.m3u8
 CCTV-14少儿,http://221.226.51.220:50081/newlive/live/hls/14/live.m3u8
 CCTV-15音乐,http://221.226.51.220:50081/newlive/live/hls/15/live.m3u8
-CCTV-1综合,http://112.123.243.37:50085/tsfile/live/0001_1.m3u8
-CCTV-2财经,http://112.123.243.37:50085/tsfile/live/0002_1.m3u8
-CCTV-3综艺,http://112.123.243.37:50085/tsfile/live/0003_1.m3u8
-CCTV-4中文国际,http://112.123.243.37:50085/tsfile/live/0004_1.m3u8
-CCTV-5体育,http://112.123.243.37:50085/tsfile/live/0005_1.m3u8
-CCTV-6电影,http://112.123.243.37:50085/tsfile/live/0007_1.m3u8
-CTV-7国防军事,http://112.123.243.37:50085/tsfile/live/0008_1.m3u8
-CCTV-8电视剧,http://112.123.243.37:50085/tsfile/live/0009_1.m3u8
-CCTV-9纪录,http://112.123.243.37:50085/tsfile/live/0010_1.m3u8
-CCTV-10科教,http://112.123.243.37:50085/tsfile/live/0011_1.m3u8
-CCTV-11戏曲,http://112.123.243.37:50085/tsfile/live/0012_1.m3u8	
-CCTV-12社会与法,http://112.123.243.37:50085/tsfile/live/0013_1.m3u8	
-CCTV-13新闻,http://112.123.243.37:50085/tsfile/live/0014_1.m3u8
-CCTV-14少儿,http://112.123.243.37:50085/tsfile/live/0015_1.m3u8
 广东卫视,http://hmfs.f3322.net:3388/hls/11/index.m3u8
 广东卫视,http://38.75.136.137:98/gslb/dsdqpub/gdwshd.m3u8?auth=testpub
 广东卫视,http://218.13.170.98:9901/tsfile/live/0017_1.m3u8
@@ -241,7 +227,6 @@ CCTV-14少儿,http://112.123.243.37:50085/tsfile/live/0015_1.m3u8
 广西卫视,http://107.150.60.122/live/gxwshd.m3u8
 广西卫视,http://218.13.170.98:9901/tsfile/live/1019_1.m3u8
 广西卫视,http://60.223.94.153:9003/hls/29/index.m3u8
-广西卫视,http://112.123.243.37:50085/tsfile/live/0137_1.m3u8
 南宁新闻综合,https://hls.nntv.cn/nnlive/XWZH_24.m3u8
 南宁新闻综合,http://hls.nntv.cn/nnlive/XWZH_24.m3u8
 桂林新闻综合,rtmp://202.103.242.190/live/TVxw
@@ -293,7 +278,6 @@ Action Hollywood,https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningi
 广西卫视,http://38.75.136.137:98/gslb/dsdqpub/gxwshd.m3u8?auth=testpub
 广西卫视,http://218.13.170.98:9901/tsfile/live/1019_1.m3u8
 广西卫视,http://60.223.94.153:9003/hls/29/index.m3u8
-广西卫视,http://112.123.243.37:50085/tsfile/live/0137_1.m3u8
 湖南卫视,http://gfr.x3322.net:9901/tsfile/live/1084_1.m3u8
 江苏卫视,http://gfr.x3322.net:9901/tsfile/live/1086_1.m3u8
 安徽卫视,http://gfr.x3322.net:9901/tsfile/live/1092_1.m3u8
