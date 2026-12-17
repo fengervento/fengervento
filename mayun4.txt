@@ -3,8 +3,6 @@ CCTV-1综合,http://219.147.245.238:25480/newlive/live/hls/1/live.m3u8
 CCTV-2财经,http://219.147.245.238:25480/newlive/live/hls/2/live.m3u8
 CCTV-3综艺,http://219.147.245.238:25480/newlive/live/hls/3/live.m3u8
 CCTV-4中文国际,http://219.147.245.238:25480/newlive/live/hls/4/live.m3u8
-CCTV-4欧洲,http://bobohome.ignorelist.com:20247/migu?id=608807419
-CCTV-4美洲,http://bobohome.ignorelist.com:20247/migu?id=608807416
 CCTV-5体育,http://219.147.245.238:25480/newlive/live/hls/5/live.m3u8
 CCTV-5+体育赛事,http://219.147.245.238:25480/newlive/live/hls/6/live.m3u8
 CCTV-6电影,http://219.147.245.238:25480/newlive/live/hls/7/live.m3u8
@@ -34,38 +32,6 @@ CCTV-11戏曲,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCT
 CCTV-12社会与法,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8
 CCTV-13新闻,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
 CCTV-17农业农村,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
-CCTV-1综合,http://bobohome.ignorelist.com:20247/migu?id=608807420
-CCTV-2财经,http://bobohome.ignorelist.com:20247/migu?id=631780532
-CCTV-3综艺,http://bobohome.ignorelist.com:20247/migu?id=624878271
-CCTV-4中文国际,http://bobohome.ignorelist.com:20247/migu?id=631780421
-CCTV-5体育,http://bobohome.ignorelist.com:20247/migu?id=641886683
-CCTV-5+体育赛事,http://bobohome.ignorelist.com:20247/migu?id=641886773
-CCTV-6电影,http://bobohome.ignorelist.com:20247/migu?id=624878396
-CCTV-7国防军事,http://bobohome.ignorelist.com:20247/migu?id=673168121
-CCTV-8电视剧,http://bobohome.ignorelist.com:20247/migu?id=624878356
-CCTV-9纪录,http://bobohome.ignorelist.com:20247/migu?id=673168140
-CCTV-10科教,http://bobohome.ignorelist.com:20247/migu?id=624878405
-CCTV-11戏曲,http://bobohome.ignorelist.com:20247/migu?id=667987558
-CCTV-12社会与法,http://bobohome.ignorelist.com:20247/migu?id=673168185
-CCTV-13新闻,http://bobohome.ignorelist.com:20247/migu?id=608807423
-CCTV-17农业农村,http://bobohome.ignorelist.com:20247/migu?id=673168256
-CCTV-1综合,http://mg.cttv.vip/608807420
-CCTV-2财经,http://mg.cttv.vip/631780532
-CCTV-3综艺,http://mg.cttv.vip/624878271
-CCTV-4中文国际,http://mg.cttv.vip/631780421
-CCTV-5体育,http://mg.cttv.vip/641886683
-CCTV-5+体育赛事,http://mg.cttv.vip/641886773
-CCTV-6电影,http://mg.cttv.vip/624878396
-CCTV-7国防军事,http://mg.cttv.vip/673168121
-CCTV-8电视剧,http://mg.cttv.vip/624878356
-CCTV-9纪录,http://mg.cttv.vip/673168140
-CCTV-10科教,http://mg.cttv.vip/624878405
-CCTV-11戏曲,http://mg.cttv.vip/667987558
-CCTV-12社会与法,http://mg.cttv.vip/673168185
-CCTV-13新闻,http://mg.cttv.vip/608807423
-CCTV-17农业农村,http://mg.cttv.vip/673168256
-CCTV-4欧洲,http://mg.cttv.vip/608807419
-CCTV-4美洲,http://mg.cttv.vip/608807416
 CCTV-1综合,http://63.141.230.178/live/cctv1hd.m3u8
 CCTV-2财经,http://63.141.230.178/live/cctv2hd.m3u8
 CCTV-3综艺,http://63.141.230.178/live/cctv3hd.m3u8
@@ -222,7 +188,6 @@ CCTV-15音乐,http://221.226.51.220:50081/newlive/live/hls/15/live.m3u8
 广州新闻,https://tencentplaywebsite.gztv.com/live/xinwen.m3u8?txSecret=c53d0e4d014632321a8e0efd6abecda4&txTime=193108637cb
 广州南国都市,https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de
 广州南国都市,https://tencentplaywebsite.gztv.com/live/nanguodushi.m3u8?txSecret=6a8b48f5aa911a8a860e061961971710&txTime=19744c5bcb0
-广东珠江,http://bobohome.ignorelist.com:20247/migu?id=639731952
 广西卫视,http://107.150.60.122/live/gxwshd.m3u8
 广西卫视,http://38.75.136.137:98/gslb/dsdqpub/gxwshd.m3u8?auth=testpub
 广西卫视,http://218.13.170.98:9901/tsfile/live/1019_1.m3u8
@@ -253,10 +218,7 @@ WionNews,https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 Zoo Moo (Australia),https://zoomoo-samsungau.amagi.tv/playlist.m3u8
 Action Hollywood,https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungau/playlist.m3u8
 省卫视,#genre#
-北京卫视,http://bobohome.ignorelist.com:20247/migu?id=630287636
-上海新闻综合,http://bobohome.ignorelist.com:20247/migu?id=651632657
-江苏卫视,http://bobohome.ignorelist.com:20247/migu?id=623899368
-广东卫视,http://bobohome.ignorelist.com:20247/migu?id=608831231
+广东卫视,http://hmfs.f3322.net:3388/hls/11/index.m3u8
 广西卫视,http://107.150.60.122/live/gxwshd.m3u8
 东方卫视,http://bobohome.ignorelist.com:20247/migu?id=651632648
 辽宁卫视,http://bobohome.ignorelist.com:20247/migu?id=630291707
@@ -307,7 +269,6 @@ Action Hollywood,https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningi
 江苏卫视,https://svipsvip.ffzyread1.com/20250101/34720_0d5e4b60/index.m3u8
 浙江新闻,https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
 云南卫视,http://218.13.14.6:60050/tsfile/live/1038_1.m3u8
-广东卫视,http://hmfs.f3322.net:3388/hls/11/index.m3u8
 广西卫视,http://113.15.109.216:59901/tsfile/live/0113_1.m3u8
 东方卫视,http://38.75.136.137:98/gslb/dsdqbv/dfwshd.m3u8?auth=test20251009
 江苏卫视,http://38.75.136.137:98/gslb/dsdqbv/jswshd.m3u8?auth=test20251009
@@ -335,7 +296,6 @@ Action Hollywood,https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningi
 凤凰资讯,http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
 凤凰香港,http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv
 风儿ventoTV,#genre#
-广东珠江,http://bobohome.ignorelist.com:20247/migu?id=639731952
 南宁新闻综合,rtmp://live.gxrb.com.cn/tv/nntv
 南宁新闻综合,https://hls.nntv.cn/nnlive/XWZH_24.m3u8
 南宁新闻综合,http://hls.nntv.cn/nnlive/XWZH_24.m3u8
